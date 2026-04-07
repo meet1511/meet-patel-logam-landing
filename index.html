@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Logam Digital Academy</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Become a Job-Ready Digital Marketer 🚀</h1>
+    <p>Master digital skills with real projects, expert mentors & placement support</p>
+    <a href="#form" class="btn">Start Your Journey</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <h2>Why Choose Us</h2>
+
+    <div class="card" data-aos="fade-up">
+      <h3>🔥 Live Projects</h3>
+      <p>Work on real client projects and gain experience.</p>
+    </div>
+
+    <div class="card" data-aos="fade-up">
+      <h3>🎯 Placement Support</h3>
+      <p>Get job-ready with interview and career support.</p>
+    </div>
+
+    <div class="card" data-aos="fade-up">
+      <h3>📈 Marketing Tools</h3>
+      <p>Learn industry tools like Google Ads & Analytics.</p>
+    </div>
+
+    <div class="card" data-aos="fade-up">
+      <h3>🏆 Certification</h3>
+      <p>Get certified and boost your career opportunities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="form" class="form-section">
+  <div class="form-container">
+    <h2>Enroll Now</h2>
+    <p>Fill your details and our team will contact you</p>
+
+    <form id="leadForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="tel" id="mobile" placeholder="Mobile Number" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="text" id="qualification" placeholder="Qualification" required>
+
+      <select id="status" required>
+        <option value="">Select Status</option>
+        <option>Student</option>
+        <option>Fresher</option>
+        <option>Working Professional</option>
+      </select>
+
+      <select id="source" required>
+        <option value="">How did you hear about us</option>
+        <option>Social Media</option>
+        <option>Friend</option>
+        <option>Google</option>
+        <option>Other</option>
+      </select>
+
+      <textarea id="message" placeholder="Message"></textarea>
+
+      <button type="submit">Apply Now</button>
+    </form>
+
+    <p id="successMsg"></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Meet Patel | Premium Landing Page</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+<script src="script.js"></script>
+
+</body>
+</html>
